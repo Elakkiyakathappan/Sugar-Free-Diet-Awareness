@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Sugar-Free Life</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body class="dashboard-body">
+
+  <section class="dashboard-header">
+    <h1>🍭 Sugar-Free Dashboard</h1>
+    <p>🌱 Your healthy journey begins here!</p>
+  </section>
+
+  <section class="dashboard-grid">
+    <div class="card card-green">
+      <h2>🌿 Today's Progress</h2>
+      <p id="sugarDays">Days Sugar-Free: <span>0</span></p>
+      <button onclick="addSugarFreeDay()">+ Add a Day</button>
+    </div>
+
+    <div class="card card-yellow">
+      <h2>🍽️ Meal Plan</h2>
+      <ul>
+        <li>🥣 Breakfast: Greek Yogurt + Berries</li>
+        <li>🍗 Lunch: Grilled Chicken + Quinoa</li>
+        <li>🥗 Dinner: Tofu Salad + Olive Oil</li>
+      </ul>
+    </div>
+
+    <div class="card card-pink">
+      <h2>💡 Health Tip</h2>
+      <p>🧘 Breathe deep, stay hydrated, and rest well.</p>
+    </div>
+
+    <div class="card card-blue">
+      <h2>💬 Daily Quote</h2>
+      <p id="dailyQuote">"You are what you eat, so don’t be fast, cheap, or fake." 🥑</p>
+    </div>
+  </section>
+
+</body>
+</html>
